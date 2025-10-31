@@ -34,7 +34,7 @@ When users click "Nouveau dossier" (New Case) button:
 VITE_API_BASE_URL=http://localhost:3001
 VITE_WS_URL=ws://localhost:3001/ws
 VITE_SITE_URL=http://localhost:5173
-VITE_SUPABASE_URL=https://kbjulpxgjqzgbkshqsme.supabase.co
+VITE_SUPABASE_URL=https://[PROJECT-ID].supabase.co
 VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 VITE_FEATURE_OUTPUT_LANGUAGE_SELECTION=true
 VITE_ENABLE_SCHEMA_DRIVEN_FORMS=true

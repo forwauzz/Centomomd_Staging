@@ -133,3 +133,33 @@ create-dr-centomo-manual.md
 
 # Audio recordings (temporary)
 backend/temp_audio_recordings/
+ 
+# Secrets and keys
+# Keep example envs tracked
+!.env.example
+!env.example
+
+# Certificates and private keys
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# SSH private keys
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Secrets directories
+secrets/
+.secrets/
+**/secrets/**
+
+# Token/config files that may hold credentials
+.npmrc
+.yarnrc
+.yarnrc.yml
+.pnpmrc
